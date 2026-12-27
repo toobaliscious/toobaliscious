@@ -1,4 +1,4 @@
-"""Generate a clean dark-theme GitHub Metrics SVG using only Python stdlib & public REST API.
+"""Generate a clean light-pastel GitHub Metrics SVG using only Python stdlib & public REST API.
 
 Zero Personal Access Token (PAT) required:
 - Reads public profile and public owned non-fork repository metadata via GitHub REST API.
@@ -27,14 +27,17 @@ MAX_LANGUAGES = 6
 REQUEST_TIMEOUT_SEC = 15
 MAX_TRANSIENT_RETRIES = 2
 
+# Soft pastel academic palette (soft blue, lavender, pastel pink, muted companions)
 LANG_COLORS = [
-    "#58A6FF",
-    "#79C0FF",
-    "#3B82F6",
-    "#60A5FA",
-    "#93C5FD",
-    "#64748B",
+    "#8BBCEB",  # soft blue
+    "#C9B8E8",  # lavender
+    "#F2C6D2",  # pastel pink
+    "#A6D4C9",  # soft sage-mint
+    "#B6CEEA",  # periwinkle mist
+    "#CBD5E1",  # soft slate
 ]
+
+STAT_BORDERS = ["#DCE8F7", "#E4DCF0", "#F4D8E0", "#DCE8F7"]
 
 
 def github_get_json(url: str) -> Any:
@@ -143,17 +146,17 @@ def collect_metrics(username: str) -> Dict[str, Any]:
 
 
 def render_svg(data: Dict[str, Any]) -> str:
-    """Render a clean, restrained dark-navy & subtle-blue SVG summary card and validate XML."""
+    """Render a warm-ivory & pastel editorial SVG summary card and validate XML."""
     user = html.escape(str(data["username"]))
     updated = html.escape(str(data["updated_utc"]))
     langs: List[Tuple[str, float]] = data["languages"]
 
     width = 760
-    height = 248
+    height = 258
     bar_x = 28
-    bar_y = 148
+    bar_y = 156
     bar_w = width - 56
-    bar_h = 10
+    bar_h = 11
 
     segments: List[str] = []
     cursor_x = float(bar_x)
@@ -161,7 +164,7 @@ def render_svg(data: Dict[str, Any]) -> str:
         seg_w = (pct / 100.0) * bar_w
         color = LANG_COLORS[idx % len(LANG_COLORS)]
         segments.append(
-            f'<rect x="{cursor_x:.2f}" y="{bar_y}" width="{max(seg_w, 1.5):.2f}" '
+            f'<rect x="{cursor_x:.2f}" y="{bar_y}" width="{max(seg_w, 2.0):.2f}" '
             f'height="{bar_h}" fill="{color}"><title>{html.escape(lang)}: {pct:.1f}%</title></rect>'
         )
         cursor_x += seg_w
@@ -172,7 +175,7 @@ def render_svg(data: Dict[str, Any]) -> str:
         col = idx % 3
         row = idx // 3
         lx = bar_x + col * col_w
-        ly = 182 + row * 22
+        ly = 192 + row * 22
         color = LANG_COLORS[idx % len(LANG_COLORS)]
         legend_items.append(
             f'<circle cx="{lx + 5:.1f}" cy="{ly - 4:.1f}" r="4.5" fill="{color}" />'
@@ -182,7 +185,7 @@ def render_svg(data: Dict[str, Any]) -> str:
 
     if not langs:
         legend_items.append(
-            f'<text x="{bar_x}" y="182" class="muted">No public programming language data available yet.</text>'
+            f'<text x="{bar_x}" y="192" class="muted">No public programming language data available yet.</text>'
         )
 
     cards = [
@@ -196,40 +199,54 @@ def render_svg(data: Dict[str, Any]) -> str:
     card_w = (width - 56 - card_gap * 3) / 4.0
     for idx, (label, value) in enumerate(cards):
         cx = bar_x + idx * (card_w + card_gap)
+        border = STAT_BORDERS[idx % len(STAT_BORDERS)]
         stat_svg.append(
-            f'<rect x="{cx:.1f}" y="62" width="{card_w:.1f}" height="56" rx="8" '
-            f'fill="#111B2E" stroke="#1F324D" stroke-width="1" />'
-            f'<text x="{cx + 14:.1f}" y="86" class="stat-val">{html.escape(value)}</text>'
-            f'<text x="{cx + 14:.1f}" y="105" class="stat-lbl">{html.escape(label)}</text>'
+            f'<rect x="{cx:.1f}" y="66" width="{card_w:.1f}" height="58" rx="12" '
+            f'fill="#FFFFFF" stroke="{border}" stroke-width="1.2" />'
+            f'<text x="{cx + 14:.1f}" y="91" class="stat-val">{html.escape(value)}</text>'
+            f'<text x="{cx + 14:.1f}" y="111" class="stat-lbl">{html.escape(label)}</text>'
         )
 
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="Public GitHub overview and top languages for {user}">
   <defs>
+    <linearGradient id="m-top" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F2C6D2"/>
+      <stop offset="50%" stop-color="#C9B8E8"/>
+      <stop offset="100%" stop-color="#8BBCEB"/>
+    </linearGradient>
+    <clipPath id="card-clip">
+      <rect x="0.75" y="0.75" width="{width - 1.5}" height="{height - 1.5}" rx="18" />
+    </clipPath>
     <clipPath id="bar-clip">
-      <rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="5" />
+      <rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="5.5" />
     </clipPath>
   </defs>
   <style>
-    .title {{ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 600; fill: #E6EDF3; }}
-    .sub {{ font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; fill: #79C0FF; }}
-    .sec {{ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 600; fill: #9FB3C8; letter-spacing: 0.4px; }}
-    .stat-val {{ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-size: 19px; font-weight: 700; fill: #58A6FF; }}
-    .stat-lbl {{ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-size: 11px; fill: #9FB3C8; }}
-    .legend-name {{ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-size: 12px; fill: #E6EDF3; }}
-    .legend-pct {{ font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11.5px; fill: #8B9EB3; }}
-    .muted {{ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-size: 11px; fill: #6E8199; }}
+    .title {{ font-family: Georgia, "Times New Roman", serif; font-size: 18px; fill: #344054; }}
+    .sub {{ font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; fill: #667085; }}
+    .sec {{ font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10.5px; font-weight: 600; fill: #667085; letter-spacing: 0.6px; }}
+    .stat-val {{ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-size: 19px; font-weight: 700; fill: #344054; }}
+    .stat-lbl {{ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-size: 11px; fill: #667085; }}
+    .legend-name {{ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 500; fill: #344054; }}
+    .legend-pct {{ font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11.5px; fill: #667085; }}
+    .muted {{ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-size: 11px; fill: #667085; }}
   </style>
 
-  <rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="12" fill="#0D1117" stroke="#1F324D" stroke-width="1" />
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="{width}" height="{height}" fill="#FAF9F6" />
+    <rect x="0" y="0" width="{width}" height="4" fill="url(#m-top)" />
+  </g>
+  <rect x="0.75" y="0.75" width="{width - 1.5}" height="{height - 1.5}" rx="18" fill="none" stroke="#E4DCF0" stroke-width="1.2" />
 
-  <text x="{bar_x}" y="35" class="title">Public GitHub Overview</text>
-  <text x="{width - bar_x}" y="35" text-anchor="end" class="sub">@{user} · Public REST API</text>
-  <line x1="{bar_x}" y1="48" x2="{width - bar_x}" y2="48" stroke="#1B2A42" stroke-width="1" />
+  <path d="M36 27 L38 32 L43 34 L38 36 L36 41 L34 36 L29 34 L34 32 Z" fill="#C9B8E8" />
+  <text x="52" y="39" class="title">Public GitHub Overview</text>
+  <text x="{width - bar_x}" y="38" text-anchor="end" class="sub">@{user} · Public REST API</text>
+  <line x1="{bar_x}" y1="52" x2="{width - bar_x}" y2="52" stroke="#ECE6F4" stroke-width="1" />
 
   {"".join(stat_svg)}
 
-  <text x="{bar_x}" y="138" class="sec">TOP LANGUAGES (OWNED NON-FORK PUBLIC REPOS · EXCL. HTML/CSS)</text>
-  <rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="5" fill="#162235" />
+  <text x="{bar_x}" y="145" class="sec">TOP LANGUAGES (OWNED NON-FORK PUBLIC REPOS · EXCL. HTML/CSS)</text>
+  <rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="5.5" fill="#EDEAF2" />
   <g clip-path="url(#bar-clip)">
     {"".join(segments)}
   </g>

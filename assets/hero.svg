@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="220" viewBox="0 0 880 220" role="img" aria-label="Tooba Aziz — Software Engineering Undergraduate and AI &amp; Computing Researcher">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF9F6"/>
+      <stop offset="52%" stop-color="#F7F5FB"/>
+      <stop offset="100%" stop-color="#F4F8FD"/>
+    </linearGradient>
+    <radialGradient id="blob-blue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8BBCEB" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#8BBCEB" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blob-lav" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C9B8E8" stop-opacity="0.36"/>
+      <stop offset="100%" stop-color="#C9B8E8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blob-pink" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F2C6D2" stop-opacity="0.36"/>
+      <stop offset="100%" stop-color="#F2C6D2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F2C6D2"/>
+      <stop offset="50%" stop-color="#C9B8E8"/>
+      <stop offset="100%" stop-color="#8BBCEB"/>
+    </linearGradient>
+    <clipPath id="hero-clip">
+      <rect x="1" y="1" width="878" height="218" rx="22"/>
+    </clipPath>
+  </defs>
+  <style>
+    .kicker {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 11px;
+      letter-spacing: 2.2px;
+      fill: #64748B;
+      font-weight: 600;
+    }
+    .name {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 46px;
+      font-weight: 400;
+      fill: #344054;
+      letter-spacing: 0.4px;
+    }
+    .role {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      font-weight: 500;
+      fill: #475467;
+    }
+    .meta {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
+      font-size: 12.5px;
+      fill: #667085;
+    }
+    .twinkle-a { animation: twinkle 4.2s ease-in-out infinite; }
+    .twinkle-b { animation: twinkle 5.4s ease-in-out infinite 1.4s; }
+    .drift { animation: drift 7s ease-in-out infinite; }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 0.95; }
+    }
+    @keyframes drift {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .twinkle-a, .twinkle-b, .drift { animation: none; opacity: 0.85; }
+    }
+  </style>
+
+  <g clip-path="url(#hero-clip)">
+    <rect x="0" y="0" width="880" height="220" fill="url(#bg-grad)"/>
+    <!-- Soft watercolor pastel halos -->
+    <circle cx="115" cy="48" r="150" fill="url(#blob-pink)"/>
+    <circle cx="770" cy="52" r="165" fill="url(#blob-blue)"/>
+    <circle cx="445" cy="215" r="185" fill="url(#blob-lav)"/>
+
+    <!-- Subtle top pastel hairline -->
+    <rect x="0" y="0" width="880" height="4" fill="url(#accent-line)"/>
+
+    <!-- Delicate left botanical blossom motif -->
+    <g transform="translate(68, 128)" fill="none" stroke="#C9B8E8" stroke-width="1.25" opacity="0.85" class="drift">
+      <circle cx="0" cy="-12" r="7.5" fill="#F2C6D2" fill-opacity="0.32" stroke="#D8A7B8"/>
+      <circle cx="11.4" cy="-3.7" r="7.5" fill="#C9B8E8" fill-opacity="0.28"/>
+      <circle cx="7" cy="9.7" r="7.5" fill="#8BBCEB" fill-opacity="0.26" stroke="#8BBCEB"/>
+      <circle cx="-7" cy="9.7" r="7.5" fill="#C9B8E8" fill-opacity="0.28"/>
+      <circle cx="-11.4" cy="-3.7" r="7.5" fill="#F2C6D2" fill-opacity="0.32" stroke="#D8A7B8"/>
+      <circle cx="0" cy="0" r="4" fill="#FAF9F6" stroke="#C9B8E8"/>
+    </g>
+
+    <!-- Delicate right geometric/botanical research orbit motif -->
+    <g transform="translate(808, 118)" fill="none" opacity="0.85">
+      <ellipse cx="0" cy="0" rx="34" ry="15" stroke="#8BBCEB" stroke-width="1.2" transform="rotate(-28)"/>
+      <ellipse cx="0" cy="0" rx="34" ry="15" stroke="#C9B8E8" stroke-width="1.2" transform="rotate(28)"/>
+      <circle cx="0" cy="0" r="5" fill="#F2C6D2" stroke="#C9B8E8" stroke-width="1.2"/>
+    </g>
+
+    <!-- Subtle four-point sparkle accents -->
+    <path class="twinkle-a" d="M138 56 L140.5 62.5 L147 65 L140.5 67.5 L138 74 L135.5 67.5 L129 65 L135.5 62.5 Z" fill="#8BBCEB"/>
+    <path class="twinkle-b" d="M742 152 L744 157 L749 159 L744 161 L742 166 L740 161 L735 159 L740 157 Z" fill="#F2C6D2"/>
+    <path class="twinkle-a" d="M758 64 L759.5 68 L763.5 69.5 L759.5 71 L758 75 L756.5 71 L752.5 69.5 L756.5 68 Z" fill="#C9B8E8"/>
+  </g>
+
+  <!-- Crisp delicate outer frame -->
+  <rect x="1" y="1" width="878" height="218" rx="22" fill="none" stroke="#E6DFEE" stroke-width="1.2"/>
+
+  <!-- Centered editorial typography -->
+  <text x="440" y="54" text-anchor="middle" class="kicker">ACADEMIC RESEARCHER  ·  SOFTWARE ENGINEER</text>
+  <text x="440" y="112" text-anchor="middle" class="name">Tooba Aziz</text>
+  <rect x="380" y="128" width="120" height="2.5" rx="1.25" fill="url(#accent-line)"/>
+  <text x="440" y="158" text-anchor="middle" class="role">BS Software Engineering Undergraduate  ·  AI, Computer Vision &amp; Security</text>
+  <text x="440" y="185" text-anchor="middle" class="meta">University of Sargodha, Pakistan  ·  Building thoughtful software &amp; trustworthy intelligent systems</text>
+</svg>

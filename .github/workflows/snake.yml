@@ -18,13 +18,13 @@ jobs:
     permissions:
       contents: read
     steps:
-      - name: Generate subtle blue-accent contribution snake SVGs
+      - name: Generate soft pastel light-theme contribution snake SVGs
         uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg?palette=github-light
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=58a6ff&color_dots=161b22,0e2a47,164878,2f74b5,58a6ff
+            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=8bbceb&color_dots=f2efe9,f2c6d2,c9b8e8,8bbceb,5e9ad6
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=8bbceb&color_dots=161b22,5e455c,6a5b8c,4f7ea8,8bbceb
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 

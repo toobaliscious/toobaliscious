@@ -1,38 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="44" viewBox="0 0 760 44" role="img" aria-label="Computer Vision Research, Applied AI Engineering, and Cybersecurity">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="46" viewBox="0 0 760 46" role="img" aria-label="Lightweight Computer Vision Research, Modern Full-Stack Engineering, and Trustworthy AI and Security">
   <style>
     .line {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
-      font-size: 16px;
+      font-size: 14.5px;
       font-weight: 500;
-      fill: #58A6FF;
+      fill: #344054;
       letter-spacing: 0.2px;
       opacity: 0;
     }
     .l1 { animation: cycle 12s infinite 0s; }
     .l2 { animation: cycle 12s infinite 4s; }
     .l3 { animation: cycle 12s infinite 8s; }
-    .dot {
-      fill: #79C0FF;
-      animation: pulse 2.4s ease-in-out infinite;
+    .star {
+      fill: #8BBCEB;
+      animation: pulse 2.8s ease-in-out infinite;
+    }
+    .star-r {
+      fill: #F2C6D2;
+      animation: pulse 2.8s ease-in-out infinite 1.4s;
     }
     @keyframes cycle {
       0% { opacity: 0; transform: translateY(4px); }
-      6%, 28% { opacity: 1; transform: translateY(0); }
+      7%, 27% { opacity: 1; transform: translateY(0); }
       34%, 100% { opacity: 0; transform: translateY(-4px); }
     }
     @keyframes pulse {
-      0%, 100% { opacity: 0.35; }
+      0%, 100% { opacity: 0.45; }
       50% { opacity: 1; }
     }
     @media (prefers-reduced-motion: reduce) {
       .l1 { animation: none; opacity: 1; }
       .l2, .l3 { animation: none; opacity: 0; }
-      .dot { animation: none; opacity: 0.9; }
+      .star, .star-r { animation: none; opacity: 0.9; }
     }
   </style>
-  <rect x="0" y="0" width="760" height="44" rx="8" fill="#0D1117" stroke="#1F324D" stroke-width="1"/>
-  <circle class="dot" cx="24" cy="22" r="4"/>
-  <text class="line l1" x="380" y="27" text-anchor="middle">Computer Vision &amp; Lightweight Deep Learning Research</text>
-  <text class="line l2" x="380" y="27" text-anchor="middle">Applied AI &amp; Full-Stack Software Engineering</text>
-  <text class="line l3" x="380" y="27" text-anchor="middle">Cybersecurity, SOC Analytics &amp; Trustworthy Systems</text>
+  <rect x="0.75" y="0.75" width="758.5" height="44.5" rx="22" fill="#FFFFFF" stroke="#E4DCF0" stroke-width="1.2"/>
+  <path class="star" d="M30 16 L32 21 L37 23 L32 25 L30 30 L28 25 L23 23 L28 21 Z"/>
+  <path class="star-r" d="M730 16 L732 21 L737 23 L732 25 L730 30 L728 25 L723 23 L728 21 Z"/>
+  <text class="line l1" x="380" y="28" text-anchor="middle">Lightweight Computer Vision &amp; Empirical Deep Learning Research</text>
+  <text class="line l2" x="380" y="28" text-anchor="middle">Modern Full-Stack Software Engineering &amp; Applied AI Systems</text>
+  <text class="line l3" x="380" y="28" text-anchor="middle">Cybersecurity Analytics, Network Inspection &amp; Trustworthy AI</text>
 </svg>
