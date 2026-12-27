@@ -254,6 +254,24 @@ My work balances **applied machine learning, computer vision research, modern fu
 
 <br />
 
+<!-- PORTFOLIO-UPDATES:START -->
+### Latest Project Updates
+
+*Automatically synced daily from public GitHub API metadata for featured repositories (reviewed via Pull Request before merging).*
+
+| Repository | Latest Update | Latest Release | Recent Activity |
+| :--- | :---: | :---: | :--- |
+| [**Fieldleaf**](https://github.com/toobaliscious/Fieldleaf) | `2026-12-27` | — | Add Moss botanical companion, assistant API guards, auth… |
+| [**my-ai-classroom**](https://github.com/toobaliscious/my-ai-classroom) | `2026-11-01` | — | feat(ui): eliminate card overflows, add interactive… |
+| [**terminal-command-cheatsheet**](https://github.com/toobaliscious/terminal-command-cheatsheet) | `2026-10-17` | — | Update CNAME |
+| [**gpress**](https://github.com/toobaliscious/gpress) | `2026-10-11` | — | feat(milestone-1): implement printos core printing… |
+| [**ThreatGuard_AI**](https://github.com/toobaliscious/ThreatGuard_AI) | `2026-06-04` | — | Edited Readme1 |
+| [**SmartExam-AI**](https://github.com/toobaliscious/SmartExam-AI) | `2026-05-29` | — | Allow .env.example in git and commit environment example |
+| [**Syntcexhub_Port_scanner**](https://github.com/toobaliscious/Syntcexhub_Port_scanner) | `2026-04-09` | — | Update port_scanner.py |
+<!-- PORTFOLIO-UPDATES:END -->
+
+<br />
+
 <p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
 <!-- 9. Mini-Website Contact Footer -->
