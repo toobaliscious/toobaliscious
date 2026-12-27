@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="98" viewBox="0 0 880 98" role="img" aria-label="Academic snapshot: BS Software Engineering, CGPA 3.45 out of 4.00, Expected Graduation June 2027">
+  <defs>
+    <filter id="da-sh" x="-2%" y="-8%" width="104%" height="122%">
+      <feDropShadow dx="0" dy="2.5" stdDeviation="2.5" flood-color="#B09BE0" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+  <style>
+    .k { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 9.8px; font-weight: 700; fill: #334155; letter-spacing: 0.7px; }
+    .v { font-family: Georgia, "Times New Roman", serif; font-size: 19px; fill: #334155; }
+    .s { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-size: 11.8px; fill: #526075; }
+  </style>
+
+  <!-- Tile 1: Baby Blue pastel sticker card + tiny book icon -->
+  <rect x="4" y="4" width="280" height="86" rx="18" fill="#FFFFFF" stroke="#9ACAF2" stroke-width="1.4" filter="url(#da-sh)"/>
+  <rect x="18" y="15" width="122" height="21" rx="10.5" fill="#DCEFFD"/>
+  <text x="79" y="29" text-anchor="middle" class="k">DEGREE PROGRAM</text>
+  <!-- Mini book doodle -->
+  <g transform="translate(248, 16)">
+    <rect x="0" y="2" width="18" height="14" rx="3" fill="#A8D5F7" stroke="#7BB8E8" stroke-width="1"/>
+    <line x1="9" y1="2" x2="9" y2="16" stroke="#FFFFFF" stroke-width="1.3"/>
+  </g>
+  <text x="18" y="58" class="v">BS Software Engineering</text>
+  <text x="18" y="77" class="s">University of Sargodha, Pakistan</text>
+
+  <!-- Tile 2: Soft Lavender + Butter Yellow star sticker card -->
+  <rect x="300" y="4" width="280" height="86" rx="18" fill="#FFFFFF" stroke="#BFAEEB" stroke-width="1.4" filter="url(#da-sh)"/>
+  <rect x="314" y="15" width="136" height="21" rx="10.5" fill="#ECE6FA"/>
+  <text x="382" y="29" text-anchor="middle" class="k">ACADEMIC STANDING</text>
+  <!-- Mini butter-yellow star doodle -->
+  <path d="M555 16 L557 21.5 L562.5 23.5 L557 25.5 L555 31 L553 25.5 L547.5 23.5 L553 21.5 Z" fill="#FBF0B8" stroke="#DEC468" stroke-width="1"/>
+  <text x="314" y="58" class="v">3.45 / 4.00 CGPA</text>
+  <text x="314" y="77" class="s">Expected Graduation: June 2027</text>
+
+  <!-- Tile 3: Blush Pink + Pale Peach sticker card + tiny heart -->
+  <rect x="596" y="4" width="280" height="86" rx="18" fill="#FFFFFF" stroke="#EEAFC5" stroke-width="1.4" filter="url(#da-sh)"/>
+  <rect x="610" y="15" width="124" height="21" rx="10.5" fill="#FDEAF0"/>
+  <text x="672" y="29" text-anchor="middle" class="k">PORTFOLIO FOCUS</text>
+  <!-- Mini blush heart doodle -->
+  <path d="M852 21 C852 17.5, 846.5 17.5, 846.5 21.5 C846.5 25.5, 852 29, 852 29 C852 29, 857.5 25.5, 857.5 21.5 C857.5 17.5, 852 17.5, 852 21 Z" fill="#F7C6D6" stroke="#E59BB5" stroke-width="1"/>
+  <text x="610" y="58" class="v">Research &amp; Engineering</text>
+  <text x="610" y="77" class="s">Lightweight AI · Full-Stack · Security</text>
+</svg>

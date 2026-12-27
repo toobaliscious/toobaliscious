@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="134" viewBox="0 0 880 134" role="img" aria-label="Technical stack pillars: AI and ML Research, Software Engineering, Testing and Databases, Cybersecurity and Systems">
+  <defs>
+    <linearGradient id="dts-top" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A8D5F7"/>
+      <stop offset="33%" stop-color="#CFC0F0"/>
+      <stop offset="66%" stop-color="#F7C6D6"/>
+      <stop offset="100%" stop-color="#FBD9C2"/>
+    </linearGradient>
+    <pattern id="dts-dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1" fill="#CFC0F0" fill-opacity="0.35"/>
+    </pattern>
+    <filter id="dts-sh" x="-2%" y="-6%" width="104%" height="118%">
+      <feDropShadow dx="0" dy="2.5" stdDeviation="2.5" flood-color="#B09BE0" flood-opacity="0.14"/>
+    </filter>
+    <clipPath id="dts-clip"><rect x="4" y="4" width="872" height="122" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .k { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 9.8px; font-weight: 700; fill: #334155; letter-spacing: 0.6px; }
+    .h { font-family: Georgia, "Times New Roman", serif; font-size: 16.5px; fill: #334155; }
+    .p { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-size: 11.8px; font-weight: 500; fill: #526075; }
+  </style>
+
+  <rect x="4" y="4" width="872" height="122" rx="18" fill="#FAF8F3" filter="url(#dts-sh)"/>
+  <g clip-path="url(#dts-clip)">
+    <rect x="4" y="4" width="872" height="122" fill="#FAF8F3"/>
+    <rect x="4" y="4" width="872" height="122" fill="url(#dts-dots)"/>
+    <rect x="4" y="4" width="872" height="4" fill="url(#dts-top)"/>
+  </g>
+  <rect x="4" y="4" width="872" height="122" rx="18" fill="none" stroke="#CFC0F0" stroke-width="1.3"/>
+
+  <!-- Pillar 1: Baby Blue + mini research book -->
+  <rect x="18" y="21" width="202" height="90" rx="15" fill="#FFFFFF" stroke="#9ACAF2" stroke-width="1.3"/>
+  <rect x="30" y="32" width="76" height="20" rx="10" fill="#DCEFFD"/>
+  <text x="68" y="45.5" text-anchor="middle" class="k">PILLAR 01</text>
+  <path d="M196 34 L197.5 38 L201.5 39.5 L197.5 41 L196 45 L194.5 41 L190.5 39.5 L194.5 38 Z" fill="#A8D5F7"/>
+  <text x="30" y="74" class="h">AI / ML &amp; Research</text>
+  <text x="30" y="94" class="p">PyTorch · MobileNetV3 · CV</text>
+
+  <!-- Pillar 2: Soft Lavender + mini sparkle -->
+  <rect x="232" y="21" width="202" height="90" rx="15" fill="#FFFFFF" stroke="#BFAEEB" stroke-width="1.3"/>
+  <rect x="244" y="32" width="76" height="20" rx="10" fill="#ECE6FA"/>
+  <text x="282" y="45.5" text-anchor="middle" class="k">PILLAR 02</text>
+  <path d="M410 34 L411.5 38 L415.5 39.5 L411.5 41 L410 45 L408.5 41 L404.5 39.5 L408.5 38 Z" fill="#CFC0F0"/>
+  <text x="244" y="74" class="h">Software Engineering</text>
+  <text x="244" y="94" class="p">TypeScript · React · Next.js</text>
+
+  <!-- Pillar 3: Blush Pink + mini heart -->
+  <rect x="446" y="21" width="202" height="90" rx="15" fill="#FFFFFF" stroke="#EEAFC5" stroke-width="1.3"/>
+  <rect x="458" y="32" width="76" height="20" rx="10" fill="#FDEAF0"/>
+  <text x="496" y="45.5" text-anchor="middle" class="k">PILLAR 03</text>
+  <path d="M624 38 C624 35.5, 620 35.5, 620 38.5 C620 41.5, 624 44, 624 44 C624 44, 628 41.5, 628 38.5 C628 35.5, 624 35.5, 624 38 Z" fill="#F7C6D6"/>
+  <text x="458" y="74" class="h">Testing &amp; Data</text>
+  <text x="458" y="94" class="p">Vitest · Playwright · Prisma</text>
+
+  <!-- Pillar 4: Pale Peach + Butter Yellow star -->
+  <rect x="660" y="21" width="202" height="90" rx="15" fill="#FFFFFF" stroke="#F2BC9D" stroke-width="1.3"/>
+  <rect x="672" y="32" width="76" height="20" rx="10" fill="#FEF0E6"/>
+  <text x="710" y="45.5" text-anchor="middle" class="k">PILLAR 04</text>
+  <path d="M838 34 L839.5 38 L843.5 39.5 L839.5 41 L838 45 L836.5 41 L832.5 39.5 L836.5 38 Z" fill="#F6DC78"/>
+  <text x="672" y="74" class="h">Security &amp; Systems</text>
+  <text x="672" y="94" class="p">Scapy · Wireshark · SOC</text>
+</svg>

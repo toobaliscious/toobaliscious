@@ -1,113 +1,150 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="220" viewBox="0 0 880 220" role="img" aria-label="Tooba Aziz — Software Engineering Undergraduate and AI &amp; Computing Researcher">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="252" viewBox="0 0 880 252" role="img" aria-label="Tooba Aziz — Dreamy Pastel Academic Researcher and Software Engineer Hero">
   <defs>
-    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FAF9F6"/>
-      <stop offset="52%" stop-color="#F7F5FB"/>
-      <stop offset="100%" stop-color="#F4F8FD"/>
+    <linearGradient id="dh-chrome" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FDECF2"/>
+      <stop offset="35%" stop-color="#F2ECFC"/>
+      <stop offset="70%" stop-color="#EAF4FE"/>
+      <stop offset="100%" stop-color="#FEF6EE"/>
     </linearGradient>
-    <radialGradient id="blob-blue" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#8BBCEB" stop-opacity="0.34"/>
-      <stop offset="100%" stop-color="#8BBCEB" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="blob-lav" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#C9B8E8" stop-opacity="0.36"/>
-      <stop offset="100%" stop-color="#C9B8E8" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="blob-pink" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#F2C6D2" stop-opacity="0.36"/>
-      <stop offset="100%" stop-color="#F2C6D2" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#F2C6D2"/>
-      <stop offset="50%" stop-color="#C9B8E8"/>
-      <stop offset="100%" stop-color="#8BBCEB"/>
+    <linearGradient id="dh-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF8F3"/>
+      <stop offset="48%" stop-color="#FDF9F7"/>
+      <stop offset="100%" stop-color="#F5FAFE"/>
     </linearGradient>
-    <clipPath id="hero-clip">
-      <rect x="1" y="1" width="878" height="218" rx="22"/>
+    <radialGradient id="dh-pink" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F7C6D6" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#F7C6D6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="dh-blue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A8D5F7" stop-opacity="0.44"/>
+      <stop offset="100%" stop-color="#A8D5F7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="dh-lav" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#CFC0F0" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#CFC0F0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="dh-peach" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FBD9C2" stop-opacity="0.44"/>
+      <stop offset="100%" stop-color="#FBD9C2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="dh-ribbon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F7C6D6"/>
+      <stop offset="28%" stop-color="#CFC0F0"/>
+      <stop offset="56%" stop-color="#A8D5F7"/>
+      <stop offset="80%" stop-color="#FBD9C2"/>
+      <stop offset="100%" stop-color="#FBF0B8"/>
+    </linearGradient>
+    <pattern id="dh-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.15" fill="#CFC0F0" fill-opacity="0.32"/>
+    </pattern>
+    <filter id="dh-sh" x="-2%" y="-4%" width="104%" height="114%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#B09BE0" flood-opacity="0.16"/>
+    </filter>
+    <clipPath id="dh-clip">
+      <rect x="6" y="4" width="868" height="238" rx="22"/>
     </clipPath>
   </defs>
   <style>
-    .kicker {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-size: 11px;
-      letter-spacing: 2.2px;
-      fill: #64748B;
-      font-weight: 600;
-    }
-    .name {
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 46px;
-      font-weight: 400;
-      fill: #344054;
-      letter-spacing: 0.4px;
-    }
-    .role {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
-      font-size: 16px;
-      font-weight: 500;
-      fill: #475467;
-    }
-    .meta {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
-      font-size: 12.5px;
-      fill: #667085;
-    }
-    .twinkle-a { animation: twinkle 4.2s ease-in-out infinite; }
-    .twinkle-b { animation: twinkle 5.4s ease-in-out infinite 1.4s; }
-    .drift { animation: drift 7s ease-in-out infinite; }
-    @keyframes twinkle {
-      0%, 100% { opacity: 0.35; }
-      50% { opacity: 0.95; }
-    }
-    @keyframes drift {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-4px); }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .twinkle-a, .twinkle-b, .drift { animation: none; opacity: 0.85; }
-    }
+    .url { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; fill: #526075; }
+    .kicker { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10.8px; font-weight: 700; letter-spacing: 2px; fill: #526075; }
+    .name { font-family: Georgia, "Times New Roman", serif; font-size: 46px; fill: #334155; letter-spacing: 0.4px; }
+    .role { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-size: 15.5px; font-weight: 600; fill: #334155; }
+    .sub { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-size: 12.5px; fill: #526075; }
+    .tw-a { animation: tw 4s ease-in-out infinite; }
+    .tw-b { animation: tw 5.2s ease-in-out infinite 1.4s; }
+    .flt { animation: flt 6.8s ease-in-out infinite; }
+    @keyframes tw { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
+    @keyframes flt { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+    @media (prefers-reduced-motion: reduce) { .tw-a, .tw-b, .flt { animation: none; opacity: 0.9; } }
   </style>
 
-  <g clip-path="url(#hero-clip)">
-    <rect x="0" y="0" width="880" height="220" fill="url(#bg-grad)"/>
-    <!-- Soft watercolor pastel halos -->
-    <circle cx="115" cy="48" r="150" fill="url(#blob-pink)"/>
-    <circle cx="770" cy="52" r="165" fill="url(#blob-blue)"/>
-    <circle cx="445" cy="215" r="185" fill="url(#blob-lav)"/>
+  <rect x="6" y="4" width="868" height="238" rx="22" fill="#FAF8F3" filter="url(#dh-sh)"/>
 
-    <!-- Subtle top pastel hairline -->
-    <rect x="0" y="0" width="880" height="4" fill="url(#accent-line)"/>
+  <g clip-path="url(#dh-clip)">
+    <rect x="6" y="4" width="868" height="238" fill="url(#dh-bg)"/>
+    <rect x="6" y="46" width="868" height="196" fill="url(#dh-dots)"/>
 
-    <!-- Delicate left botanical blossom motif -->
-    <g transform="translate(68, 128)" fill="none" stroke="#C9B8E8" stroke-width="1.25" opacity="0.85" class="drift">
-      <circle cx="0" cy="-12" r="7.5" fill="#F2C6D2" fill-opacity="0.32" stroke="#D8A7B8"/>
-      <circle cx="11.4" cy="-3.7" r="7.5" fill="#C9B8E8" fill-opacity="0.28"/>
-      <circle cx="7" cy="9.7" r="7.5" fill="#8BBCEB" fill-opacity="0.26" stroke="#8BBCEB"/>
-      <circle cx="-7" cy="9.7" r="7.5" fill="#C9B8E8" fill-opacity="0.28"/>
-      <circle cx="-11.4" cy="-3.7" r="7.5" fill="#F2C6D2" fill-opacity="0.32" stroke="#D8A7B8"/>
-      <circle cx="0" cy="0" r="4" fill="#FAF9F6" stroke="#C9B8E8"/>
+    <!-- Soft dreamy pastel clouds -->
+    <circle cx="105" cy="95" r="155" fill="url(#dh-pink)"/>
+    <circle cx="775" cy="95" r="160" fill="url(#dh-blue)"/>
+    <circle cx="440" cy="240" r="185" fill="url(#dh-lav)"/>
+    <circle cx="240" cy="220" r="120" fill="url(#dh-peach)"/>
+
+    <!-- Soft Pastel Browser Chrome Bar (light, cheerful, zero dark bar) -->
+    <rect x="6" y="4" width="868" height="42" fill="url(#dh-chrome)"/>
+    <line x1="6" y1="46" x2="874" y2="46" stroke="#DFD5F2" stroke-width="1.2"/>
+    <circle cx="30" cy="25" r="5.5" fill="#F7C6D6" stroke="#E59BB5" stroke-width="1"/>
+    <circle cx="48" cy="25" r="5.5" fill="#FBF0B8" stroke="#E0C76B" stroke-width="1"/>
+    <circle cx="66" cy="25" r="5.5" fill="#A8D5F7" stroke="#7BB8E8" stroke-width="1"/>
+
+    <!-- Browser URL Pill -->
+    <rect x="262" y="13" width="356" height="24" rx="12" fill="#FFFFFF" stroke="#DCD2F0" stroke-width="1.1"/>
+    <circle cx="279" cy="25" r="3.2" fill="#A8D5F7"/>
+    <text x="444" y="28.5" text-anchor="middle" class="url">github.com/toobaliscious  ·  research &amp; code</text>
+
+    <!-- Cute pastel ribbon bow in top-right chrome -->
+    <g transform="translate(838, 25)">
+      <path d="M0 0 C-10 -8, -16 -2, -11 5 C-7 7, -2 3, 0 0 Z" fill="#F7C6D6" stroke="#DF95AF" stroke-width="1"/>
+      <path d="M0 0 C10 -8, 16 -2, 11 5 C7 7, 2 3, 0 0 Z" fill="#F7C6D6" stroke="#DF95AF" stroke-width="1"/>
+      <circle cx="0" cy="0" r="3" fill="#FBF0B8" stroke="#DF95AF" stroke-width="1"/>
     </g>
 
-    <!-- Delicate right geometric/botanical research orbit motif -->
-    <g transform="translate(808, 118)" fill="none" opacity="0.85">
-      <ellipse cx="0" cy="0" rx="34" ry="15" stroke="#8BBCEB" stroke-width="1.2" transform="rotate(-28)"/>
-      <ellipse cx="0" cy="0" rx="34" ry="15" stroke="#C9B8E8" stroke-width="1.2" transform="rotate(28)"/>
-      <circle cx="0" cy="0" r="5" fill="#F2C6D2" stroke="#C9B8E8" stroke-width="1.2"/>
+    <!-- Delicate curved dotted trail -->
+    <path d="M126 196 Q205 224 276 200" fill="none" stroke="#CFC0F0" stroke-width="1.5" stroke-dasharray="3 5"/>
+    <path d="M604 200 Q675 224 754 194" fill="none" stroke="#A8D5F7" stroke-width="1.5" stroke-dasharray="3 5"/>
+
+    <!-- Elevated Crisp White Editorial Inner Card -->
+    <rect x="176" y="64" width="528" height="160" rx="20" fill="#FFFFFF" fill-opacity="0.92" stroke="#E2D9F3" stroke-width="1.2"/>
+
+    <!-- Left Cute Cozy Doodle Cluster: Pastel Blossom + Stacked Study Books -->
+    <g transform="translate(88, 134)" class="flt">
+      <!-- Cute 5-petal pastel flower -->
+      <circle cx="-10" cy="-24" r="7.5" fill="#F7C6D6" stroke="#E59BB5" stroke-width="1.1"/>
+      <circle cx="1" cy="-31" r="7.5" fill="#FBD9C2" stroke="#E6A582" stroke-width="1.1"/>
+      <circle cx="12" cy="-24" r="7.5" fill="#CFC0F0" stroke="#B09BE0" stroke-width="1.1"/>
+      <circle cx="8" cy="-12" r="7.5" fill="#A8D5F7" stroke="#7BB8E8" stroke-width="1.1"/>
+      <circle cx="-6" cy="-12" r="7.5" fill="#F7C6D6" stroke="#E59BB5" stroke-width="1.1"/>
+      <circle cx="1" cy="-21" r="4.8" fill="#FBF0B8" stroke="#DEC56C" stroke-width="1"/>
+      <!-- Cute stacked books below flower -->
+      <rect x="-26" y="16" width="54" height="13" rx="4" fill="#A8D5F7" stroke="#7BB8E8" stroke-width="1.2"/>
+      <line x1="-18" y1="16" x2="-18" y2="29" stroke="#FFFFFF" stroke-width="1.5"/>
+      <rect x="-20" y="30" width="52" height="13" rx="4" fill="#CFC0F0" stroke="#B09BE0" stroke-width="1.2"/>
+      <line x1="-12" y1="30" x2="-12" y2="43" stroke="#FFFFFF" stroke-width="1.5"/>
+      <rect x="-24" y="44" width="56" height="13" rx="4" fill="#F7C6D6" stroke="#E59BB5" stroke-width="1.2"/>
+      <line x1="-16" y1="44" x2="-16" y2="57" stroke="#FFFFFF" stroke-width="1.5"/>
     </g>
 
-    <!-- Subtle four-point sparkle accents -->
-    <path class="twinkle-a" d="M138 56 L140.5 62.5 L147 65 L140.5 67.5 L138 74 L135.5 67.5 L129 65 L135.5 62.5 Z" fill="#8BBCEB"/>
-    <path class="twinkle-b" d="M742 152 L744 157 L749 159 L744 161 L742 166 L740 161 L735 159 L740 157 Z" fill="#F2C6D2"/>
-    <path class="twinkle-a" d="M758 64 L759.5 68 L763.5 69.5 L759.5 71 L758 75 L756.5 71 L752.5 69.5 L756.5 68 Z" fill="#C9B8E8"/>
+    <!-- Right Cute Cozy Doodle Cluster: Pastel Laptop + Warm Coffee Mug -->
+    <g transform="translate(792, 140)" class="flt">
+      <!-- Cute pastel laptop -->
+      <rect x="-32" y="-26" width="56" height="36" rx="6" fill="#FFFFFF" stroke="#7BB8E8" stroke-width="1.4"/>
+      <rect x="-27" y="-21" width="46" height="26" rx="3" fill="#EDF6FE"/>
+      <line x1="-21" y1="-13" x2="-5" y2="-13" stroke="#B09BE0" stroke-width="2" stroke-linecap="round"/>
+      <line x1="-21" y1="-7" x2="7" y2="-7" stroke="#E59BB5" stroke-width="2" stroke-linecap="round"/>
+      <line x1="-21" y1="-1" x2="1" y2="-1" stroke="#7BB8E8" stroke-width="2" stroke-linecap="round"/>
+      <rect x="-38" y="10" width="68" height="7" rx="3.5" fill="#C6E2FA" stroke="#7BB8E8" stroke-width="1.2"/>
+      <!-- Cozy pastel peach coffee cup + tiny heart steam -->
+      <rect x="-8" y="28" width="24" height="20" rx="6" fill="#FBD9C2" stroke="#E6A582" stroke-width="1.2"/>
+      <path d="M16 32 C22 32, 22 43, 16 43" fill="none" stroke="#E6A582" stroke-width="1.5"/>
+      <path d="M4 22 C4 18, 0 18, 0 21 C0 24, 4 26, 4 26 C4 26, 8 24, 8 21 C8 18, 4 18, 4 22 Z" fill="#F7C6D6"/>
+    </g>
+
+    <!-- Twinkling Butter-Yellow & Baby-Blue Stars + Blush Heart -->
+    <path class="tw-a" d="M144 82 L146.5 88.5 L153 91 L146.5 93.5 L144 100 L141.5 93.5 L135 91 L141.5 88.5 Z" fill="#F6DC78"/>
+    <path class="tw-b" d="M736 82 L738.5 88.5 L745 91 L738.5 93.5 L736 100 L733.5 93.5 L727 91 L733.5 88.5 Z" fill="#A8D5F7"/>
+    <path class="tw-a" d="M726 196 L727.8 200.5 L732.3 202.3 L727.8 204.1 L726 208.6 L724.2 204.1 L719.7 202.3 L724.2 200.5 Z" fill="#F7C6D6"/>
+    <path class="tw-b" d="M152 192 C152 188, 146 188, 146 192 C146 196, 152 200, 152 200 C152 200, 158 196, 158 192 C158 188, 152 188, 152 192 Z" fill="#F7C6D6"/>
+
+    <!-- Pastel rainbow ribbon bottom edge -->
+    <rect x="6" y="238" width="868" height="4" fill="url(#dh-ribbon)"/>
   </g>
 
-  <!-- Crisp delicate outer frame -->
-  <rect x="1" y="1" width="878" height="218" rx="22" fill="none" stroke="#E6DFEE" stroke-width="1.2"/>
+  <rect x="6" y="4" width="868" height="238" rx="22" fill="none" stroke="#D8CCF0" stroke-width="1.4"/>
 
-  <!-- Centered editorial typography -->
-  <text x="440" y="54" text-anchor="middle" class="kicker">ACADEMIC RESEARCHER  ·  SOFTWARE ENGINEER</text>
-  <text x="440" y="112" text-anchor="middle" class="name">Tooba Aziz</text>
-  <rect x="380" y="128" width="120" height="2.5" rx="1.25" fill="url(#accent-line)"/>
-  <text x="440" y="158" text-anchor="middle" class="role">BS Software Engineering Undergraduate  ·  AI, Computer Vision &amp; Security</text>
-  <text x="440" y="185" text-anchor="middle" class="meta">University of Sargodha, Pakistan  ·  Building thoughtful software &amp; trustworthy intelligent systems</text>
+  <!-- Editorial Centered Typography (Crisp Charcoal Text ONLY) -->
+  <text x="440" y="94" text-anchor="middle" class="kicker">ACADEMIC RESEARCHER  ·  SOFTWARE ENGINEER</text>
+  <text x="440" y="146" text-anchor="middle" class="name">Tooba Aziz</text>
+  <rect x="364" y="160" width="152" height="3.5" rx="1.75" fill="url(#dh-ribbon)"/>
+  <text x="440" y="186" text-anchor="middle" class="role">BS Software Engineering  ·  AI, Computer Vision &amp; Security</text>
+  <text x="440" y="209" text-anchor="middle" class="sub">University of Sargodha, Pakistan  ·  Building thoughtful software &amp; trustworthy AI</text>
 </svg>

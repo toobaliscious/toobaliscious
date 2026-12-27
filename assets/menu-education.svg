@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 196 68" width="196" height="68" role="img" aria-label="Education — BS SE · 3.45">
+  <defs>
+    <filter id="sh_menu_education_svg" x="-12%" y="-18%" width="124%" height="144%">
+      <feDropShadow dx="0" dy="3" stdDeviation="2.6" flood-color="#E8D38A" flood-opacity="0.34"/>
+    </filter>
+  </defs>
+  <g transform="rotate(1.3 98.0 34.0)" filter="url(#sh_menu_education_svg)">
+    <!-- White die-cut vinyl sticker outline -->
+    <rect x="6" y="6" width="184" height="56" rx="20" fill="#FFFFFF" stroke="#F4EFFA" stroke-width="1"/>
+    <!-- Inner pastel sticker card -->
+    <rect x="10.5" y="10.5" width="175" height="47" rx="16" fill="#FFFDF3" stroke="#F2DC8F" stroke-width="1.35"/>
+    <!-- Subtle inner dotted sticker stitch -->
+    <rect x="13.5" y="13.5" width="169" height="41" rx="13" fill="none" stroke="#F2DC8F" stroke-width="0.7" stroke-dasharray="2.5 3.5" opacity="0.55"/>
+    <!-- Left pastel icon medallion -->
+    <circle cx="33" cy="34" r="16.5" fill="#FDF5D4" stroke="#EED47B" stroke-width="1.1"/>
+    
+          <!-- Cute Pastel Graduation Cap -->
+          <path d="M 26 31.5 L 26 37.2 Q 33 41 40 37.2 L 40 31.5 Z" fill="#C9B8E8" stroke="#9C86CE" stroke-width="1.15" stroke-linejoin="round"/>
+          <polygon points="33,21 45,27.2 33,33.2 21,27.2" fill="#A8D5F7" stroke="#75AEE0" stroke-width="1.2" stroke-linejoin="round"/>
+          <circle cx="33" cy="27.2" r="1.6" fill="#FBF0B8" stroke="#75AEE0" stroke-width="0.9"/>
+          <path d="M 33 27.2 Q 41 29.5 42.2 36.2" stroke="#E5B95B" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+          <ellipse cx="42.2" cy="37.6" rx="1.7" ry="2.4" fill="#F4C96B"/>
+        
+    <!-- Card title & sublabel (charcoal readable text) -->
+    <text x="58" y="31.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#334155" letter-spacing="0.1">Education</text>
+    <text x="58" y="46.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#64748B">BS SE · 3.45</text>
+    <!-- Tiny decorative sparkle dot on top-right -->
+    <circle cx="175" cy="20" r="2.2" fill="#E8C96B" opacity="0.75"/>
+    <circle cx="170" cy="23.5" r="1.2" fill="#E8C96B" opacity="0.5"/>
+  </g>
+</svg>
