@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="258" viewBox="0 0 760 258" role="img" aria-label="Public GitHub overview and top languages for toobaliscious">
+  <defs>
+    <linearGradient id="m-top" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F2C6D2"/>
+      <stop offset="50%" stop-color="#C9B8E8"/>
+      <stop offset="100%" stop-color="#8BBCEB"/>
+    </linearGradient>
+    <clipPath id="card-clip">
+      <rect x="0.75" y="0.75" width="758.5" height="256.5" rx="18" />
+    </clipPath>
+    <clipPath id="bar-clip">
+      <rect x="28" y="156" width="704" height="11" rx="5.5" />
+    </clipPath>
+  </defs>
+  <style>
+    .title { font-family: Georgia, "Times New Roman", serif; font-size: 18px; fill: #344054; }
+    .sub { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; fill: #667085; }
+    .sec { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 10.5px; font-weight: 600; fill: #667085; letter-spacing: 0.6px; }
+    .stat-val { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-size: 19px; font-weight: 700; fill: #344054; }
+    .stat-lbl { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-size: 11px; fill: #667085; }
+    .legend-name { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 500; fill: #344054; }
+    .legend-pct { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11.5px; fill: #667085; }
+    .muted { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; font-size: 11px; fill: #667085; }
+  </style>
+
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="760" height="258" fill="#FAF9F6" />
+    <rect x="0" y="0" width="760" height="4" fill="url(#m-top)" />
+  </g>
+  <rect x="0.75" y="0.75" width="758.5" height="256.5" rx="18" fill="none" stroke="#E4DCF0" stroke-width="1.2" />
+
+  <path d="M36 27 L38 32 L43 34 L38 36 L36 41 L34 36 L29 34 L34 32 Z" fill="#C9B8E8" />
+  <text x="52" y="39" class="title">Public GitHub Overview</text>
+  <text x="732" y="38" text-anchor="end" class="sub">@toobaliscious · Public REST API</text>
+  <line x1="28" y1="52" x2="732" y2="52" stroke="#ECE6F4" stroke-width="1" />
+
+  <rect x="28.0" y="66" width="167.0" height="58" rx="12" fill="#FFFFFF" stroke="#DCE8F7" stroke-width="1.2" /><text x="42.0" y="91" class="stat-val">14</text><text x="42.0" y="111" class="stat-lbl">Original Public Repos</text><rect x="207.0" y="66" width="167.0" height="58" rx="12" fill="#FFFFFF" stroke="#E4DCF0" stroke-width="1.2" /><text x="221.0" y="91" class="stat-val">0</text><text x="221.0" y="111" class="stat-lbl">GitHub Stars</text><rect x="386.0" y="66" width="167.0" height="58" rx="12" fill="#FFFFFF" stroke="#F4D8E0" stroke-width="1.2" /><text x="400.0" y="91" class="stat-val">0</text><text x="400.0" y="111" class="stat-lbl">Public Forks</text><rect x="565.0" y="66" width="167.0" height="58" rx="12" fill="#FFFFFF" stroke="#DCE8F7" stroke-width="1.2" /><text x="579.0" y="91" class="stat-val">2024</text><text x="579.0" y="111" class="stat-lbl">Member Since</text>
+
+  <text x="28" y="145" class="sec">TOP LANGUAGES (OWNED NON-FORK PUBLIC REPOS · EXCL. HTML/CSS)</text>
+  <rect x="28" y="156" width="704" height="11" rx="5.5" fill="#EDEAF2" />
+  <g clip-path="url(#bar-clip)">
+    <rect x="28.00" y="156" width="438.60" height="11" fill="#8BBCEB"><title>TypeScript: 62.3%</title></rect><rect x="466.60" y="156" width="246.48" height="11" fill="#C9B8E8"><title>Python: 35.0%</title></rect><rect x="713.08" y="156" width="16.71" height="11" fill="#F2C6D2"><title>JavaScript: 2.4%</title></rect><rect x="729.79" y="156" width="2.21" height="11" fill="#A6D4C9"><title>C++: 0.3%</title></rect>
+  </g>
+
+  <circle cx="33.0" cy="188.0" r="4.5" fill="#8BBCEB" /><text x="44.0" y="192.0" class="legend-name">TypeScript</text><text x="244.7" y="192.0" text-anchor="end" class="legend-pct">62.3%</text><circle cx="267.7" cy="188.0" r="4.5" fill="#C9B8E8" /><text x="278.7" y="192.0" class="legend-name">Python</text><text x="479.3" y="192.0" text-anchor="end" class="legend-pct">35.0%</text><circle cx="502.3" cy="188.0" r="4.5" fill="#F2C6D2" /><text x="513.3" y="192.0" class="legend-name">JavaScript</text><text x="714.0" y="192.0" text-anchor="end" class="legend-pct">2.4%</text><circle cx="33.0" cy="210.0" r="4.5" fill="#A6D4C9" /><text x="44.0" y="214.0" class="legend-name">C++</text><text x="244.7" y="214.0" text-anchor="end" class="legend-pct">0.3%</text>
+
+  <text x="732" y="244" text-anchor="end" class="muted">Updated 2027-01-02 UTC · Zero-PAT workflow</text>
+</svg>
